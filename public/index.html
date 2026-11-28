@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoleStore - Shoes for Everyone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="logo">👟 SoleStore</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#cart">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO BANNER ===== -->
+  <section class="hero" id="home">
+    <h1>New Collection 2026</h1>
+    <p>Comfort, style and quality — delivered to your door.</p>
+    <a href="#shop" class="btn">Shop Now</a>
+  </section>
+
+  <!-- ===== PRODUCTS ===== -->
+  <section class="section" id="shop">
+    <h2>Our Shoes</h2>
+    <div class="product-grid" id="product-list">
+
+    </div>
+  </section>
+
+  <!-- ===== CART ===== -->
+  <section class="section cart" id="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items">
+      <li class="empty">Your cart is empty.</li>
+    </ul>
+    <p class="total">Total: Rs. <span id="cart-total">0</span></p>
+  </section>
+
+  <!-- ===== CHECKOUT FORM ===== -->
+  <section class="section" id="checkout">
+    <h2>Checkout</h2>
+    <form id="order-form">
+      <input type="text"  id="customer-name"    placeholder="Your Name"       required>
+      <input type="tel"   id="customer-phone"   placeholder="Phone Number"    required>
+      <textarea           id="customer-address" placeholder="Delivery Address" required></textarea>
+      <button type="submit" class="btn">Place Order</button>
+    </form>
+    <p id="order-message"></p>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2026 SoleStore · Made with ❤️ in Kohat</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

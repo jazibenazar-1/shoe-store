@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Air Runner",     "price": 8500,  "image": "images/air.jpg", "category": "Sports" },
+  { "id": 2, "name": "Classic Leather","price": 12000, "image": "images/leather.jpg", "category": "Formal" },
+  { "id": 3, "name": "Street Sneaker", "price": 6500,  "image": "images/sneekers.jpg", "category": "Casual" },
+  { "id": 4, "name": "Trail Boot",     "price": 15000, "image": "images/trail.jpg", "category": "Outdoor" },
+  { "id": 5, "name": "Kohat Peshawari","price": 4500,  "image": "images/peshawari.jpg", "category": "Traditional" },
+  { "id": 6, "name": "Daily Slip-On",  "price": 3500,  "image": "images/slip.jpg", "category": "Casual" }
+]
