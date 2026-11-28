@@ -8,7 +8,15 @@ const PORT = process.env.PORT || 3000;   // hosting gives its own PORT; locally 
 
 // File locations
 const PRODUCTS_FILE = path.join(__dirname, 'data', 'products.json');
-const ORDERS_FILE   = path.join(__dirname, 'data', 'orders.json');
+// On Vercel, only /tmp is writable. Locally we use data/orders.json
+const ORDERS_FILE = process.env.VERCEL
+  ? '/tmp/orders.json'
+  : path.join(__dirname, 'data', 'orders.json');
+
+// Create the orders file if it doesn't exist yet
+if (!fs.existsSync(ORDERS_FILE)) {
+  fs.writeFileSync(ORDERS_FILE, '[]');
+}
 
 // ===== 2. MIDDLEWARE =====
 app.use(express.json());                                   // understand JSON sent by the browser
