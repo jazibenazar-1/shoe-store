@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "hamza",
+    "phone": "066999",
+    "address": "abd",
+    "items": [
+      {
+        "id": 6,
+        "name": "Daily Slip-On",
+        "price": 3500,
+        "qty": 1
+      }
+    ],
+    "total": 3500,
+    "date": "28/11/2026, 9:23:41 pm"
+  }
+]
