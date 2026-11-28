@@ -92,7 +92,8 @@ document.getElementById('order-form').addEventListener('submit', async (event) =
     items: cart,
     total: cart.reduce((sum, item) => sum + item.price * item.qty, 0)
   };
-
+  const button = event.target.querySelector('button');
+  button.disabled = true;   // stop double clicks
   try {
     const response = await fetch('/api/orders', {
       method: 'POST',
@@ -115,6 +116,7 @@ document.getElementById('order-form').addEventListener('submit', async (event) =
     message.style.color = 'red';
     message.textContent = '❌ Something went wrong. Please try again.';
   }
+    button.disabled = false;
 });
 
 // ===== START =====
